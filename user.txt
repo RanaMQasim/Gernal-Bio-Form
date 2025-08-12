@@ -1,0 +1,18 @@
+Name: Qasim
+Father Name: yamin
+Age: 23
+Gender: Male
+School: comsats
+Hobbies: Reading
+----------------------------
+
+Name: Qasim
+Father Name: yamin
+Date of Birth: 2002-12-06
+Age: 22
+Gender: Male
+School: Dps
+City: sahiwal
+Address: sahiwal
+Hobbies: Reading, Sports
+----------------------------
